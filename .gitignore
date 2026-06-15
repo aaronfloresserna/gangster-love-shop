@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Original unprocessed source photos (clean copies live in assets/products/)
+WhatsApp Image *.jpeg
+
+# Node (in case a build step is added later)
+node_modules/
+dist/
+.env
